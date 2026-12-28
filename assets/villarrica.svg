@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 205" width="1080" height="205">
+  <title>Cristóbal González Reyno · Microbial genomics and bioinformatics</title>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop stop-color="#081d33"/><stop offset=".53" stop-color="#0b3048"/><stop offset="1" stop-color="#29858e"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop stop-color="#081d33"/><stop offset=".55" stop-color="#0b3048"/><stop offset="1" stop-color="#14677b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="205" fill="url(#sky)"/>
+  <circle cx="945" cy="83" r="55" fill="#ffd093"/>
+  <path fill="#478c99" d="M580 154l69-32 23 3 54-27 47 13 82-6 71-17 34 13 54-26 16 6 50-22v99z"/>
+  <path fill="#194565" d="M655 150Q772 109 836 52l23-1Q918 111 1020 149z"/>
+  <path fill="#b2d9e3" d="M741 114Q797 86 836 52l23-1 30 28-23-10-6 11-14-16-29 32 8-19-39 29 12-14z"/>
+  <path fill="#fff6df" d="M848 52l11-1Q898 93 960 122l-41-13-24-17 4 11-30-28 9 22z"/>
+  <path fill="#0b3048" d="M523 155l140-16 53-17 63 14 26-9 60 16 68-18 27 2 50-26 28 5 42-22v75z"/>
+  <path fill="url(#lake)" d="M0 154h1080v51H0z"/>
+  <path stroke="#76cfc8" opacity=".7" stroke-linecap="round" d="M655 155h425M722 166h65m-29 7h53m-143 10h64m69 7h77m111-26h53m-31 11h38m-74 20h77"/>
+  <path stroke="#ffdaaa" stroke-width="2" stroke-linecap="round" d="M897 158h90m-67 5h47m-31 6h36m-63 6h45m-22 8h26m-16 9h9"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="45" y="92" font-size="46" font-weight="700" fill="#fff">Cristóbal González Reyno</text>
+    <text x="47" y="136" font-size="28" fill="#8de4d7">Microbial genomics &amp; bioinformatics</text>
+  </g>
+</svg>
