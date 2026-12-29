@@ -2,38 +2,61 @@
 
 **PhD candidate · Universidad de La Frontera · Temuco, Chile** &nbsp; [ORCID](https://orcid.org/0009-0007-6867-9178) · [LinkedIn](https://www.linkedin.com/in/cristobalreyno/)
 
-I’m a biotechnologist and interdisciplinary researcher with an **MSc in Applied Cellular and Molecular Biology** (highest distinction, 2024). I’m completing my **PhD in Sciences at Universidad de La Frontera, Chile**.
+I’m a biotechnologist with an **MSc in Applied Cellular and Molecular Biology** (highest distinction, 2024). I’m completing my **PhD in Sciences at Universidad de La Frontera**, where I study microbial diversity and antimicrobial resistance in freshwater environments.
 
-My work combines **experimental molecular biology, microbiology, genomics, bioinformatics and biostatistics**. I study microbial diversity and antimicrobial resistance in freshwater environments. In my doctoral research, I compare bacterial isolates from Lake Villarrica with public genomes to understand how gene content varies across strains and species.
-
-My experience spans microbial isolation, nucleic acid extraction, molecular detection, next-generation sequencing and the analysis of genomic and metagenomic data. Drawing on my background in software development and database design, I build **bioinformatics tools and automated workflows** that make genomic analyses easier to reproduce and share.
-
-My international experience includes doctoral research at **Xiamen University, China**, and specialised training at **Hiroshima University, Japan**, spanning microbial genomics, environmental microbiology and algal bloom monitoring.
+My work brings together **molecular biology, microbial genomics, bioinformatics and biostatistics**. I isolate and sequence bacteria, compare their genomes and study how microbial communities vary across environments. I also develop software to help researchers trace biological records to their sources and reproduce their analyses.
 
 ## Research highlights
 
-- **Comparative genomics** — I use Bactopia on Nextflow to assess bacterial genomes and Panaroo to compare gene content. I write Python scripts to study how the frequency of gene families varies among species.
-- **Pipeline evaluation** — I compared 21 bacterial genome analysis pipelines across 76 criteria, including maintenance, provenance and recovery from interrupted runs. As first author, I presented *Beyond Feature Counts* at the Chilean Society for Bioinformatics meeting in Pucón and the Biological Society of Chile meeting in Valdivia in 2026.
-- **Microbial ecology** — I analyse 16S and 18S amplicon data in R with phyloseq, vegan and NetCoMi to study microbial communities in aquatic environments.
+### Microbial genomics and antimicrobial resistance
+
+Which genes are widespread within a bacterial species but uncommon across its genus? In my doctoral research, I compare bacteria isolated from Lake Villarrica with publicly available genomes. I examine gene frequencies at both scales to investigate how genetic diversity and antimicrobial resistance determinants vary across species and environments.
+
+### Microbial ecology of harmful algal blooms
+
+I contributed to the analysis of 16S and 18S rRNA metabarcoding data from Chilean Patagonian fjords. We found that microbial diversity and community composition differed between blooms of *Heterosigma akashiwo* and *Alexandrium catenella*. We also found differences between the two size fractions of seawater we sampled.
+
+[Zhou et al. (2026) · Marine Environmental Research](https://doi.org/10.1016/j.marenvres.2026.107949)
+
+### Freshwater microbial ecology and nutrient cycling
+
+How do bacterial communities vary across the sediments of a nutrient-enriched lake? In Lake Villarrica, southern Chile, we found that bacterial communities differed among sampling sites. Our analysis of their predicted functions highlighted a potential role in nitrogen cycling, particularly nitrification and denitrification.
+
+[Campos et al. (2023) · Microbial Ecology](https://doi.org/10.1007/s00248-023-02173-2)
+
+### Choosing bacterial genome analysis pipelines
+
+I compared **21 pipelines across 76 criteria** to help laboratories choose a workflow suited to their research question, sequencing data and computing resources. For example, 19 pipelines documented support for short reads, but only eight supported hybrid analyses combining short and long reads. I also assessed whether researchers could trace results back to a run, recover from interruptions and maintain the workflow over time.
+
+As first author, I presented the poster *Beyond Feature Counts: Choosing Fit-for-Purpose and Sustainable Pipelines for Bacterial Whole-Genome Analysis* at two meetings in Chile.
+
+- 5th Annual Meeting of the Chilean Society for Bioinformatics · Pucón, November 2026
+- 69th Annual Meeting of the Biological Society of Chile · Valdivia, December 2026
+
+### Applied biostatistics in clinical laboratory research
+
+I co-authored a study evaluating whether changes to sample handling under Lean management helped a clinical laboratory deliver results faster. We compared turnaround times before and after the changes. For glucose tests in the adult emergency department, turnaround time fell from **84 to 73 minutes**, a statistically significant reduction of 13%.
+
+[Letelier et al. (2021) · Journal of Medical Biochemistry](https://doi.org/10.5937/jomb0-26055)
+
+[View my research profile on ORCID](https://orcid.org/0009-0007-6867-9178)
 
 ## Research software
 
-A single sample can have several sequencing runs. I build tools that preserve these relationships, flag incomplete records and help researchers trace data back to their source.
-
-| Software | What it does |
+| Project | Research problem and contribution |
 | --- | --- |
-| [**Genomes Metadata Fetcher**](https://github.com/Cristobalreyno/Genomics) · [v2.1](https://github.com/Cristobalreyno/Genomics/releases/tag/v2.1) | Matches NCBI assemblies to Datasets reports by versioned accession. Keeps records with missing reports and flags them for review. [Automated checks](https://github.com/Cristobalreyno/Genomics/actions/workflows/check.yml) |
-| [**Sequencing Metadata Curator**](https://github.com/Cristobalreyno/sequencing-metadata-curator) | Links studies, samples, experiments and runs in SQLite so repeated runs do not inflate sample counts. |
-| [**PubMed Record Retriever**](https://github.com/Cristobalreyno/pubmed-record-retriever) | Checks returned PubMed IDs against the requested IDs and saves verified records locally so interrupted searches can resume. |
-| [**Coastal Bloom Events**](https://github.com/Cristobalreyno/coastal-bloom-events) | Summarises satellite chlorophyll-a events by year, keeping 300 m and 4 km observations separate. |
+| [**Genomes Metadata Fetcher**](https://github.com/Cristobalreyno/Genomics) · [v2.1](https://github.com/Cristobalreyno/Genomics/releases/tag/v2.1) | When comparing isolates with public genomes, missing metadata can leave gaps in a dataset. The tool matches NCBI assembly records to reports and flags missing reports while retaining each assembly. [Automated checks](https://github.com/Cristobalreyno/Genomics/actions/workflows/check.yml) |
+| [**Sequencing Metadata Curator**](https://github.com/Cristobalreyno/sequencing-metadata-curator) | A single sample can have multiple sequencing runs. The curator links studies, samples, experiments and runs so researchers can count distinct samples accurately. |
+| [**PubMed Record Retriever**](https://github.com/Cristobalreyno/pubmed-record-retriever) | Literature searches can stop midway. The retriever checks each returned identifier and saves verified records so researchers can resume an interrupted search. |
+| [**Coastal Bloom Events**](https://github.com/Cristobalreyno/coastal-bloom-events) | Satellite observations at different spatial resolutions can describe the same event. The tool summarises chlorophyll-a events by year and keeps 300 m and 4 km observations separate. |
 
 The curator and PubMed retriever are development previews. Both include synthetic examples, as does Coastal Bloom Events.
 
-## Research across Chile, China and Japan
+## International research and training
 
-- **Xiamen University, China · 2025–2026** — During my doctoral research stay, I analysed satellite chlorophyll-a time series to study coastal algal blooms. This work inspired Coastal Bloom Events.
-- **Universidad de La Frontera, Chile · 2021–2023** — As a research assistant on a Chile–China collaboration, I analysed genomic and metagenomic data from lake sediments in both countries.
-- **Hiroshima University, Japan · October–November 2022** — I completed a JICA training programme through SATREPS-MACH on monitoring and forecasting harmful algal blooms for aquaculture and coastal fisheries in Chile.
+- **Xiamen University, China · 2025–2026** — During my doctoral research stay, I compared bacterial genomes and analysed microbial communities. In a separate study, I used satellite chlorophyll-a time series to examine coastal algal blooms. That work inspired Coastal Bloom Events.
+- **Chile–China research collaboration · 2021–2023** — As a research assistant at Universidad de La Frontera, I analysed genomic and metagenomic data from lake sediments in both countries to study differences in microbial communities.
+- **Hiroshima University, Japan · 2022** — Through the JICA and SATREPS-MACH training programme, I studied how monitoring and forecasting harmful algal blooms could support aquaculture and coastal fisheries in Chile.
 
 ## Technical expertise
 
@@ -52,8 +75,8 @@ The curator and PubMed retriever are development previews. Both include syntheti
 
 ## Teaching and science outreach
 
-- **Universidad de La Frontera** — I prepared and taught genomics practicals on sequence retrieval, read quality and interpretation of genomic data. I also covered digital PCR in teaching and previously assisted with courses in general biology and experimental design.
-- **Universidad Católica de Temuco** — I taught research methodology, critical reading of scientific literature and quantitative data analysis.
+- **Universidad de La Frontera** — I taught students to retrieve public sequences, assess read quality and interpret bacterial genome and metagenome results. I also covered digital PCR in teaching and previously assisted with courses in general biology and experimental design.
+- **Universidad Católica de Temuco** — I taught students to frame research questions, critically assess published studies and interpret quantitative data.
 - **Science outreach** — I took part in the Tour de las Ciencias and Explora activities in 2018, PROMUEVE-BIOREN (2022–2025) and SOMOS UFRO (2026), where I represented the Applied Microbial Ecology Laboratory.
 
 ## Selected training and certifications
@@ -69,8 +92,3 @@ The curator and PubMed retriever are development previews. Both include syntheti
 | 2017 | Fundamentals of Fluorescence Microscopy | Leica Microsystems |
 | 2015 | Laboratory Biosafety | Mutual de Seguridad |
 | 2014 | Design and Analysis of Multilevel Studies · Design and Analysis of Clinical Studies | Universidad de La Frontera, Faculty of Medicine |
-
-## Selected publications
-
-- Zhou et al. (2026). [Microbial communities in coastal seawater during *Heterosigma akashiwo* and *Alexandrium catenella* blooms in Chilean Patagonian fjords](https://doi.org/10.1016/j.marenvres.2026.107949). *Marine Environmental Research*, 217, 107949.
-- Campos et al. (2023). [Structure and functional properties of bacterial communities in surface sediments of the recently declared nutrient-saturated Lake Villarrica in southern Chile](https://doi.org/10.1007/s00248-023-02173-2). *Microbial Ecology*, 86, 1513–1533.
