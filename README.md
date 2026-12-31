@@ -70,6 +70,8 @@ The curator and PubMed retriever are development previews. Both include syntheti
 | Biostatistics | Experimental design and statistical analysis in R and Jamovi |
 | Programming | Python, R, Bash and SQL |
 | Software development | Relational database design, SQLite, workflow automation, Git and automated testing with GitHub Actions |
+| AI-assisted programming | ChatGPT, OpenAI Codex, Google Gemini and Antigravity for scientific programming, debugging and workflow development. I check generated code against tests and independent reference data. |
+| Local inference | Configured and ran Qwen4-35B-A3B on Apple Silicon using MLX and oMLX for on-device inference. |
 | Scientific computing | Linux, high-performance computing, Slurm, Conda and Nextflow-based workflows |
 | Environmental monitoring | Satellite imagery, chlorophyll-a time series and algal bloom analysis |
 
